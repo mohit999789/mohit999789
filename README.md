@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 I am Mohit Patel. I am pursuing MCA from VIT Vellore.and and i am learning the MERN stack.and keen interested in DSA/Competitive Coding.
 
 <!--
 **mohit999789/mohit999789** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
