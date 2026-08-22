@@ -1,4 +1,4 @@
-## Hi there 👋 I am Mohit Patel. I am pursuing MCA from VIT Vellore.and and i am learning the MERN stack.and keen interested in DSA/Competitive Coding.
+## Hi there 👋 I am Mohit Patel. I am pursuing MCA from VIT Vellore.and and i am learning the Machine Learning and Data Science , and keen interested in DSA/Competitive Coding.
 
 
 
